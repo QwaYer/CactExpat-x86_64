@@ -1,0 +1,4 @@
+name: expat
+version: 2.10.0
+arch: x86_64
+description: Expat XML parser for CactOS
